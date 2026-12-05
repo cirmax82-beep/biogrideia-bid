@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>시장 동향 | 환경입찰정보망</title>
+<meta name="description" content="환경·재해·인허가 용역의 월별 공고·계약, 분야·지역별 발주, 발주기관·업체 순위를 기간을 골라 봅니다.">
+<meta property="og:title" content="시장 동향">
+<meta property="og:description" content="환경·재해·인허가 용역의 월별 공고·계약, 분야·지역별 발주, 발주기관·업체 순위를 기간을 골라 봅니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://bid.biogrideia.com/stats/">
+<meta property="og:url" content="https://bid.biogrideia.com/stats/">
+<meta property="og:site_name" content="환경입찰정보망">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://bid.biogrideia.com/og/default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="환경입찰정보망">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JL8R6YDRYS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-JL8R6YDRYS",{"content_group": "동향"});</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/board.css?v=6dc34561">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="환경입찰">
+<script>try{var t=localStorage.getItem("radar:theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "환경입찰정보망", "item": "https://bid.biogrideia.com/"}, {"@type": "ListItem", "position": 2, "name": "시장 동향", "item": "https://bid.biogrideia.com/stats/"}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">환경입찰정보망</a>
+    <nav class="topnav" aria-label="둘러보기"><a href="../brief/">브리핑</a><a href="../f/">분야</a><a href="../stats/">동향</a><a href="../#awards">낙찰 공고</a><a href="../#radar">계약</a><a href="../a/">발주기관</a><a href="../co/">업체</a><a href="../guide/">가이드</a></nav>
+    <button type="button" class="theme-btn" data-theme-toggle aria-label="다크 모드 전환" title="다크 모드 전환">🌙</button>
+    
+  </div>
+</header>
+
+<main class="wrap detail stats-page" data-stats>
+  <nav class="crumbs" aria-label="위치"><a href="../">환경입찰정보망</a> › 시장 동향</nav>
+  <h1>시장 동향</h1>
+  <p class="lead">환경·재해·인허가 용역의 공고·계약을 기간·분야·지역별로 봅니다. <a href="../report/">월간 리포트</a></p>
+  <div class="filters stats-filters">
+    <div class="controls">
+      <label class="sr-only" for="s-period">기간</label>
+      <select id="s-period" data-ctl="period">
+        <option value="12">최근 12개월</option><option value="36">최근 3년</option><option value="60">최근 5년</option>
+        <option value="custom">직접 지정</option>
+      </select>
+      <span data-custom hidden>
+        <label class="sr-only" for="s-from">시작 달</label><select id="s-from" data-ctl="from"></select>
+        <label class="sr-only" for="s-to">끝 달</label><select id="s-to" data-ctl="to"></select>
+      </span>
+      <label class="sr-only" for="s-cat">분야</label><select id="s-cat" data-ctl="cat"></select>
+      <label class="sr-only" for="s-sido">지역</label><select id="s-sido" data-ctl="sido"></select>
+    </div>
+    <p class="result"><span data-period-label>불러오는 중…</span> · <span data-coverage></span></p>
+  </div>
+  <p class="empty" data-empty hidden>고른 조건에 맞는 자료가 없습니다.</p>
+  <section class="stats kpis" aria-label="요약" data-kpis></section>
+  <section class="related chart-card"><h2>월별 공고 수</h2><div data-chart="bids"></div></section>
+  <section class="related chart-card"><h2>월별 계약금액 <span class="muted">억 원 · 장기계속은 그 해 계약금액(금차)</span></h2><div data-chart="amount"></div></section>
+  <div class="chart-grid">
+    <section class="related chart-card"><h2>분야별 공고 <span class="muted">한 공고가 여러 분야면 분야마다</span></h2><div data-chart="cats"></div></section>
+    <section class="related chart-card"><h2>시·도별 공고 <span class="muted">발주기관 소재지</span></h2><div data-chart="sidos"></div></section>
+    <section class="related chart-card"><h2>공고 많은 발주기관</h2><div data-chart="agencies"></div></section>
+    <section class="related chart-card"><h2>계약금액 많은 업체 <span class="muted">대표사 기준</span></h2><div data-chart="corps"></div></section>
+  </div>
+  <p class="note">분류는 참가자격 면허·공고명으로 자동으로 붙여 틀릴 수 있습니다. 계약금액은 대표사(주계약업체)에 모두 넣어 셌습니다
+    (공동수급 지분율은 대부분 공개되지 않음). 장기계속계약은 차수마다 그 해 계약금액(금차)으로 세어 총액이 겹치지 않고,
+    변경계약은 새 계약으로 세지 않고 처음 계약한 달(착수일 기준)에 넣습니다.</p>
+</main>
+<script src="../assets/stats.js?v=6dc34561" defer></script>
+<footer class="foot">
+  <div class="wrap">
+    <p>자료: 조달청 나라장터와 연계기관(수자원공사·LH 등) 전자조달의 입찰공고·낙찰·계약정보 (공공데이터포털 Open API), 수집 기간 전체. 업체 대표자 이름·사업자번호 등은 싣지 않습니다.</p>
+    <p><a href="../">환경입찰정보망 첫 화면</a></p>
+    <p class="foot-links"><a href="../guide/">입찰 가이드·무료 알림</a> · <a href="../privacy/">개인정보처리방침</a> · <a href="mailto:cirmax82@gmail.com?subject=%5B%ED%99%98%EA%B2%BD%EC%9E%85%EC%B0%B0%EC%A0%95%EB%B3%B4%EB%A7%9D%5D%20%EC%98%A4%EB%A5%98%EC%8B%A0%EA%B3%A0%C2%B7%EC%9A%94%EC%B2%AD%C2%B7%EB%AC%B8%EC%9D%98" data-report>오류신고·문의 (cirmax82@gmail.com)</a></p>
+  </div>
+</footer>
+<script src="../assets/board.js?v=6dc34561" defer></script>
+</body>
+</html>
