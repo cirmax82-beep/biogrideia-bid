@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>입찰 가이드 · 사정률 검증 · 무료 알림 | 환경입찰정보망</title>
+<meta name="description" content="환경·인허가 용역 실제 사정률 검증 결과, 17개 분야별 평균 낙찰률·경쟁률, PQ·사후PQ·지명경쟁 구분법과 무료 RSS 알림 안내.">
+<meta property="og:title" content="입찰 가이드 · 사정률 검증 · 무료 알림 | 환경입찰정보망">
+<meta property="og:description" content="환경·인허가 용역 실제 사정률 검증 결과, 17개 분야별 평균 낙찰률·경쟁률, PQ·사후PQ·지명경쟁 구분법과 무료 RSS 알림 안내.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://bid.biogrideia.com/guide/">
+<meta property="og:url" content="https://bid.biogrideia.com/guide/">
+<meta property="og:site_name" content="환경입찰정보망">
+<meta property="og:locale" content="ko_KR">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JL8R6YDRYS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-JL8R6YDRYS",{"content_group": "입찰 가이드"});</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/board.css?v=5539026a">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="환경입찰">
+<script>try{var t=localStorage.getItem("radar:theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">환경입찰정보망</a>
+    <nav class="topnav" aria-label="둘러보기"><a href="../brief/">브리핑</a><a href="../f/">분야</a><a href="../stats/">동향</a><a href="../#awards">낙찰 공고</a><a href="../#radar">계약</a><a href="../a/">발주기관</a><a href="../co/">업체</a><a href="../guide/">가이드</a></nav>
+    <button type="button" class="theme-btn" data-theme-toggle aria-label="다크 모드 전환" title="다크 모드 전환">🌙</button>
+    <span class="updated">2026-12-12 21:18</span>
+  </div>
+</header>
+<main class="wrap detail guide">
+  <nav class="crumbs" aria-label="위치"><a href="../">환경입찰정보망</a> › 입찰 가이드</nav>
+  <h1>입찰 가이드 · 데이터 검증 · 무료 알림</h1>
+  <p class="lead">환경입찰정보망에 쌓인 실제 공공데이터를 투명하게 검증하고, 실무에서 바로 쓰는 활용법을 정리했습니다.</p>
+
+  <section class="guide-sec" id="verify">
+    <h2>1. 발주기관 사정률 검증 (실제 개찰 교차 검증)</h2>
+    
+    <p>표본 5건 이상 발주기관 1,685곳의 최근 1년 실제 개찰 <b>61,841건</b>을 대상으로, 각 개찰 건을 뺀 나머지 기록으로 기관 평균을 구해 비교했습니다(Leave-One-Out 교차 검증). 단순 100% 기준보다 평균 오차가 <b>+0.009%p</b> 줄고, ±1% 이내 적중률이 <b>+0.7%p</b> 높았습니다.</p>
+    <div class="table-wrap"><table class="tbl">
+      <thead><tr><th>기준</th><th class="r">평균 오차(MAE)</th><th class="r">±0.5% 이내</th><th class="r">±1.0% 이내</th><th class="r">±2.0% 이내</th></tr></thead>
+      <tbody>
+        <tr><td>단순 기준 (사정률 100%)</td><td class="r">0.569%p</td><td class="r">52.0%</td><td class="r">83.9%</td><td class="r">99.6%</td></tr>
+        <tr class="win"><td><b>발주기관 평균 사정률</b></td><td class="r"><b>0.561%p</b></td><td class="r"><b>52.2%</b></td><td class="r"><b>84.5%</b></td><td class="r"><b>99.7%</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">※ 복수예가 15개 중 추첨된 4개의 평균으로 예정가격이 정해지므로, 과거 통계는 참고 지표일 뿐 미래 사정률을 보장하지 않습니다.</p>
+  </section>
+
+  <section class="guide-sec" id="rates-by-cat">
+    <h2>2. 17개 분야별 최근 1년 실제 낙찰률·참가업체수</h2>
+    <p class="tbl-hint" aria-hidden="true">← 표를 좌우로 밀어 전체 항목을 확인하세요 →</p>
+    <div class="table-wrap"><table class="tbl">
+      <thead><tr><th>분야</th><th class="r">최근 1년 낙찰</th><th class="r">평균 낙찰률</th><th class="r">중앙 낙찰률</th><th class="r">평균 참가</th></tr></thead>
+      <tbody><tr><td><a href="../f/1종/"><span class="pill" data-cat="eia1"><i class="dot"></i>1종</span> 1종 환경영향평가</a></td><td class="r">841건</td><td class="r">87.61%</td><td class="r">88.03%</td><td class="r">15.9개사</td></tr><tr><td><a href="../f/2종/"><span class="pill" data-cat="eco2"><i class="dot"></i>2종</span> 2종 자연생태조사</a></td><td class="r">117건</td><td class="r">89.84%</td><td class="r">88.34%</td><td class="r">6.6개사</td></tr><tr><td><a href="../f/학술/"><span class="pill" data-cat="academic"><i class="dot"></i>학술</span> 학술·복원·기타</a></td><td class="r">165건</td><td class="r">90.64%</td><td class="r">88.65%</td><td class="r">6.3개사</td></tr><tr><td><a href="../f/해양/"><span class="pill" data-cat="marine"><i class="dot"></i>해양</span> 해양환경영향조사·해양이용협의</a></td><td class="r">220건</td><td class="r">88.91%</td><td class="r">88.28%</td><td class="r">11.0개사</td></tr><tr><td><a href="../f/탄소·컨설팅/"><span class="pill" data-cat="carbon"><i class="dot"></i>탄소·컨설팅</span> 온실가스·탄소중립·환경컨설팅</a></td><td class="r">11건</td><td class="r">89.77%</td><td class="r">88.50%</td><td class="r">3.6개사</td></tr><tr><td><a href="../f/측정/"><span class="pill" data-cat="measure"><i class="dot"></i>측정</span> 측정대행·먹는물</a></td><td class="r">360건</td><td class="r">89.58%</td><td class="r">88.31%</td><td class="r">6.5개사</td></tr><tr><td><a href="../f/토양/"><span class="pill" data-cat="soil"><i class="dot"></i>토양</span> 토양오염조사·정화</a></td><td class="r">96건</td><td class="r">88.37%</td><td class="r">88.08%</td><td class="r">10.8개사</td></tr><tr><td><a href="../f/석면/"><span class="pill" data-cat="asbestos"><i class="dot"></i>석면</span> 석면조사·감리</a></td><td class="r">330건</td><td class="r">89.93%</td><td class="r">90.05%</td><td class="r">14.2개사</td></tr><tr><td><a href="../f/실내공기/"><span class="pill" data-cat="indoor"><i class="dot"></i>실내공기</span> 실내공기질 측정</a></td><td class="r">215건</td><td class="r">88.51%</td><td class="r">88.19%</td><td class="r">9.8개사</td></tr><tr><td><a href="../f/지하수/"><span class="pill" data-cat="groundwater"><i class="dot"></i>지하수</span> 지하수영향조사</a></td><td class="r">240건</td><td class="r">88.47%</td><td class="r">88.09%</td><td class="r">18.2개사</td></tr><tr><td><a href="../f/기술진단/"><span class="pill" data-cat="diag"><i class="dot"></i>기술진단</span> 기술진단(하수·악취 등)</a></td><td class="r">442건</td><td class="r">87.45%</td><td class="r">87.94%</td><td class="r">12.2개사</td></tr><tr><td><a href="../f/관리대행/"><span class="pill" data-cat="mgmt"><i class="dot"></i>관리대행</span> 환경관리대행·TMS·상하수</a></td><td class="r">117건</td><td class="r">88.48%</td><td class="r">88.15%</td><td class="r">16.1개사</td></tr><tr><td><a href="../f/재해/"><span class="pill" data-cat="disaster"><i class="dot"></i>재해</span> 재해영향평가</a></td><td class="r">421건</td><td class="r">88.61%</td><td class="r">88.11%</td><td class="r">20.1개사</td></tr><tr><td><a href="../f/교육환경/"><span class="pill" data-cat="edu"><i class="dot"></i>교육환경</span> 교육환경평가</a></td><td class="r">5건</td><td class="r">88.41%</td><td class="r">88.59%</td><td class="r">7.4개사</td></tr><tr><td><a href="../f/교통/"><span class="pill" data-cat="traffic"><i class="dot"></i>교통</span> 교통영향평가</a></td><td class="r">105건</td><td class="r">88.88%</td><td class="r">88.04%</td><td class="r">20.5개사</td></tr><tr><td><a href="../f/지하안전/"><span class="pill" data-cat="underground"><i class="dot"></i>지하안전</span> 지하안전영향평가</a></td><td class="r">151건</td><td class="r">88.71%</td><td class="r">88.13%</td><td class="r">16.4개사</td></tr><tr><td><a href="../f/지표조사/"><span class="pill" data-cat="heritage"><i class="dot"></i>지표조사</span> 매장유산 지표조사</a></td><td class="r">89건</td><td class="r">89.14%</td><td class="r">88.26%</td><td class="r">10.8개사</td></tr></tbody>
+    </table></div>
+    <p class="note">낙찰률 50%~110% 정상 범위 기준. 협상에 의한 계약이나 단가계약이 섞인 분야는 평균 낙찰률 편차가 클 수 있습니다.</p>
+  </section>
+
+  <section class="guide-sec" id="badges">
+    <h2>3. 투찰가 계산 공식 &amp; 공고 뱃지 구분법</h2>
+    <p>공고 상세 페이지의 <b>투찰가 계산기</b>는 아래 공식으로 하한 투찰금액을 계산합니다(원 미만 올림):</p>
+    <p class="formula"><code>하한 투찰금액 = (예정가격 − A값) × 낙찰하한율 + A값</code> (예정가격 = 기초금액 × 사정률)</p>
+    <ul class="guide-list">
+      <li><span class="tag flag" data-flag="pq">PQ</span> <b>사전 사업수행능력평가</b> — 가격입찰 전에 수행능력평가서를 먼저 제출해 적격 점수를 통과해야 투찰할 수 있습니다.</li>
+      <li><span class="tag flag" data-flag="pq">사후PQ</span> <b>가격입찰 후 PQ</b> — 가격입찰을 먼저 진행하고 개찰 후 상위 순위 업체부터 PQ 심사를 받습니다.</li>
+      <li><span class="tag flag" data-flag="nom">지명경쟁</span> <b>지명경쟁</b> — 앞 단계 PQ 통과 등으로 발주기관이 지명한 업체만 참가할 수 있습니다.</li>
+      <li><span class="tag flag">협상</span> <b>협상에 의한 계약</b> — 낙찰하한율이 아니라 기술·가격 제안서 종합평가로 우선협상대상자를 정합니다.</li>
+      <li><span class="tag flag">공동수급</span> / <span class="tag flag">지역의무공동</span> — 여러 업체가 컨소시엄으로 참가 가능하며, 지역의무공동은 해당 지역 업체 지분 참여가 필수입니다.</li>
+    </ul>
+  </section>
+
+  <section class="guide-sec" id="free-alert">
+    <h2>4. 유료 문자 없이 무료로 새 공고 알림 받기 (텔레그램 · RSS · 브리핑)</h2>
+    <p class="formula"><b>📢 가장 쉬운 방법 — 텔레그램 무료 알림 채널</b>: 회원가입 없이 채널만 구독하면 평일 아침 새 공고·곧 마감·낙찰 브리핑이 휴대폰으로 자동 도착합니다. <a class="nw" href="https://t.me/biogrid_bid" target="_blank" rel="noopener"><b>텔레그램 채널 구독하기&nbsp;↗</b></a></p>
+    <p>환경입찰정보망은 회원가입·결제 없이 100% 무료로 운영합니다. 아래 <b>RSS 주소</b>를 슬랙(Slack)·팀즈(Teams)·텔레그램 봇(예: Feed Reader Bot)이나 휴대폰 RSS 앱(Feedly·Inoreader 등)에 등록하면 새 공고가 올라올 때마다 무료 알림을 받을 수 있습니다.</p>
+    <ul class="rss-list"><li><span class="rss-name">전체 새 입찰 공고</span><code>https://bid.biogrideia.com/feed.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed.xml">주소 복사</button></li><li><span class="rss-name">오늘의 브리핑 (평일 요약)</span><code>https://bid.biogrideia.com/brief/feed.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/brief/feed.xml">주소 복사</button></li><li><span class="rss-name">1종 환경영향평가</span><code>https://bid.biogrideia.com/feed/eia1.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed/eia1.xml">주소 복사</button></li><li><span class="rss-name">2종 자연생태조사</span><code>https://bid.biogrideia.com/feed/eco2.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed/eco2.xml">주소 복사</button></li><li><span class="rss-name">측정대행</span><code>https://bid.biogrideia.com/feed/measure.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed/measure.xml">주소 복사</button></li><li><span class="rss-name">학술·복원·기타</span><code>https://bid.biogrideia.com/feed/academic.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed/academic.xml">주소 복사</button></li><li><span class="rss-name">해양환경</span><code>https://bid.biogrideia.com/feed/marine.xml</code><button type="button" class="chip small" data-copy-rss="https://bid.biogrideia.com/feed/marine.xml">주소 복사</button></li></ul>
+    <p class="note" data-rss-msg aria-live="polite"></p>
+    <p class="note">사내 단톡방 공유는 상단 <a href="../brief/">오늘의 브리핑</a>에서 원하는 분야·지역만 골라 <b>‘요약 글 복사’</b>를 누르면 1초 만에 붙여 넣을 수 있습니다.</p>
+  </section>
+
+  <section class="guide-sec" id="limits">
+    <h2>5. 자동 분류의 한계와 확인 원칙</h2>
+    <ul class="guide-list">
+      <li>분야 분류는 참가자격 면허(<b>확실</b>)와 공고명 키워드(<b>추정</b>) 규칙으로 자동 처리합니다. 간혹 누락·오분류가 생길 수 있으므로 <b>투찰 전 반드시 원문 공고서를 확인</b>하세요.</li>
+      <li>‘우리 회사 설정(보유 면허·소재지)’은 이 브라우저에만 저장되며 서버로 전송되지 않습니다. 면허제한 정보가 비어 있는 일부 연계기관 공고는 원문에서 참가 자격을 직접 확인해야 합니다.</li>
+    </ul>
+  </section>
+  <section class="guide-sec" id="contact">
+    <h2>6. 오류신고 · 기능요청 · 문의</h2>
+    <p>빠진 공고나 분류 오류 신고, 기능 요청, 이용 Q&amp;A 및 의견은 <a href="mailto:cirmax82@gmail.com?subject=%5B%ED%99%98%EA%B2%BD%EC%9E%85%EC%B0%B0%EC%A0%95%EB%B3%B4%EB%A7%9D%5D%20%EC%98%A4%EB%A5%98%EC%8B%A0%EA%B3%A0%C2%B7%EC%9A%94%EC%B2%AD%C2%B7%EB%AC%B8%EC%9D%98" data-report><b>cirmax82@gmail.com</b></a> 로 보내 주세요.</p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>자료: 조달청 나라장터 및 연계기관 전자조달 (공공데이터포털 Open API). 모든 기능은 회원가입 없이 무료입니다.</p>
+    <p><a href="../">환경입찰정보망 첫 화면</a></p>
+    <p class="foot-links"><a href="../guide/">입찰 가이드·무료 알림</a> · <a href="../privacy/">개인정보처리방침</a> · <a href="mailto:cirmax82@gmail.com?subject=%5B%ED%99%98%EA%B2%BD%EC%9E%85%EC%B0%B0%EC%A0%95%EB%B3%B4%EB%A7%9D%5D%20%EC%98%A4%EB%A5%98%EC%8B%A0%EA%B3%A0%C2%B7%EC%9A%94%EC%B2%AD%C2%B7%EB%AC%B8%EC%9D%98" data-report>오류신고·문의 (cirmax82@gmail.com)</a></p>
+  </div>
+</footer>
+<script src="../assets/board.js?v=5539026a" defer></script>
+</body>
+</html>
