@@ -1,0 +1,17 @@
+# Cloudflare Pages 응답 헤더 (https://developers.cloudflare.com/pages/configuration/headers/)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# 첫 화면은 하루 3번 바뀌므로 브라우저에는 5분만 보관
+/
+  Cache-Control: public, max-age=300
+
+/index.html
+  Cache-Control: public, max-age=300
+
+# CSS·JS 는 주소에 ?v=내용해시 가 붙어 바뀌면 주소도 바뀐다 → 길게 보관
+/assets/*
+  Cache-Control: public, max-age=604800
